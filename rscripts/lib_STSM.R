@@ -1,6 +1,5 @@
-# Llibreria projecte HW-SPEEDY
+# Llibreria projecte HW-LAI
 # Laura Paredes-Fortuny (l.paredes-fortuny@meteo.ub.edu)
-# Last update: 2026-04-30
 # Llista de funcions disponibles: 
 # get_parameters
 # get_quickplot_map_nolatlon
